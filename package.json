@@ -1,0 +1,5 @@
+{
+  "name": "demo",
+  "scripts": { "test": "jest" },
+  "dependencies": { "jest": "^29.0.0" }
+}
